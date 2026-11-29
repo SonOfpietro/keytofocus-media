@@ -165,7 +165,9 @@
     "publication": "2026-11-30T18:30:00+01:00",
     "approved_by_dawid": false,
     "auto": true,
-    "status": "gotowa",
-    "caption": "Na klucz wybrałem kod kreskowy z pasty do zębów. Teraz wieczorne „tylko zerknę” zaczyna się przy umywalce – i często kończy się umytymi zębami.\n\nKey to Focus blokuje wybrane aplikacje, a dostęp na ustalony czas daje przyłożenie klucza NFC albo zeskanowanie aparatem kodu kreskowego z rzeczy, którą masz w domu. Działa offline, aplikacja zapisuje tylko skrót kodu, nie jego treść.\n\nSzukam testerów: Android 8+. Bez NFC też – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Testy są bezpłatne. Zgłoszenia: link w bio.\n\nCo u ciebie zostałoby kluczem: pasta, książka czy herbata?\n\n#KeyToFocus #mniejscrollowania #cyfrowenawyki #skupienie #Android"
+    "status": "zaplanowana",
+    "caption": "Na klucz wybrałem kod kreskowy z pasty do zębów. Teraz wieczorne „tylko zerknę” zaczyna się przy umywalce – i często kończy się umytymi zębami.\n\nKey to Focus blokuje wybrane aplikacje, a dostęp na ustalony czas daje przyłożenie klucza NFC albo zeskanowanie aparatem kodu kreskowego z rzeczy, którą masz w domu. Działa offline, aplikacja zapisuje tylko skrót kodu, nie jego treść.\n\nSzukam testerów: Android 8+. Bez NFC też – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Testy są bezpłatne. Zgłoszenia: link w bio.\n\nCo u ciebie zostałoby kluczem: pasta, książka czy herbata?\n\n#KeyToFocus #mniejscrollowania #cyfrowenawyki #skupienie #Android",
+    "metricool_id": 446427396,
+    "metricoolUuid": "-8090312268292928853"
   }
 ]
