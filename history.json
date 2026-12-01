@@ -169,5 +169,23 @@
     "caption": "Na klucz wybrałem kod kreskowy z pasty do zębów. Teraz wieczorne „tylko zerknę” zaczyna się przy umywalce – i często kończy się umytymi zębami.\n\nKey to Focus blokuje wybrane aplikacje, a dostęp na ustalony czas daje przyłożenie klucza NFC albo zeskanowanie aparatem kodu kreskowego z rzeczy, którą masz w domu. Działa offline, aplikacja zapisuje tylko skrót kodu, nie jego treść.\n\nSzukam testerów: Android 8+. Bez NFC też – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Testy są bezpłatne. Zgłoszenia: link w bio.\n\nCo u ciebie zostałoby kluczem: pasta, książka czy herbata?\n\n#KeyToFocus #mniejscrollowania #cyfrowenawyki #skupienie #Android",
     "metricool_id": 446427396,
     "metricoolUuid": "-8090312268292928853"
+  },
+  {
+    "date": "2026-12-02",
+    "slug": "zakryta-pianka",
+    "hook": "Przedszkolak kontra pianka.",
+    "theme": "test marshmallow (W. Mischel, E. Ebbesen, A. Zeiss, Stanford 1970–1972): przedszkolaki czekały dłużej, gdy pianki nie widziały (klosz na talerzu, słupki „na widoku” vs „zakryta”); jedna dziewczynka po prostu zasnęła → „Nasza pianka świeci i wibruje” → przykrywką jest blokada (klosz z kłódką nad telefonem), klucz (tag NFC albo kod z książki) leży w innym pokoju → „Silna wola? Raczej przykrywka.” i druga pianka na talerzu",
+    "format": "A (spokojna animacja-wyjaśnienie, eksperyment + źródło, styl v2, canvas)",
+    "file": "media/2026-12-02-zakryta-pianka.mp4",
+    "cover": "media/2026-12-02-zakryta-pianka.jpg",
+    "videoCoverMilliseconds": 1500,
+    "duration": 23.7,
+    "publication": "2026-12-02T19:00:00+01:00",
+    "approved_by_dawid": false,
+    "auto": true,
+    "status": "zaplanowana",
+    "caption": "W teście marshmallow przedszkolaki dłużej czekały na drugą piankę, gdy pierwszej nie widziały. Jedna dziewczynka po prostu zasnęła (W. Mischel i in., Stanford, 1970–1972).\n\nKey to Focus działa jak taka przykrywka: wybrane aplikacje są zablokowane, a dostęp na ustalony czas daje dopiero fizyczny klucz. Możesz go zostawić w innym pokoju, więc trzeba po niego wstać.\n\nSzukam testerów: Android 8+. Bez NFC też – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Testy są bezpłatne. Zgłoszenia: link w bio.\n\nCo jest twoją pianką?\n\n#KeyToFocus #mniejscrollowania #cyfrowenawyki #skupienie #Android",
+    "metricool_id": 449456991,
+    "metricoolUuid": "1302703233939885169"
   }
 ]
