@@ -27,6 +27,14 @@ Powód zmiany: rolki 15–16.11 były tym samym szablonem z podmienionym tekstem
   - Jedna myśl prowadzona obrazem: morze → maszt → oś „spokój → pokusa” → dzisiejsza półka z kluczem. Nawiązanie do początku (statek za oknem) spina całość.
   - Jeden cichy żart na końcu, który wynika z historii: „Lina opcjonalna.”
   - Dźwięk opowiada razem z obrazem: fale, wiosła, pieśń syren dopiero po zawiązaniu liny.
+- **Test jakości – zanim zaczniesz rysować i po renderze** (lekcja „Pasta pilnuje” 30.11, Dawid: słaba). Rolka przechodzi tylko, jeśli na każde pytanie odpowiedź brzmi TAK; jeśli nie – zmień pomysł, nie łataj:
+  1. Czy jest człowiek (albo postać) z zamiarem, a nie tylko przedmiot lub sceneria? Przedmiot nie może być bohaterem – nie ma myśli ani emocji, więc „POV: jesteś pastą/kluczem/telefonem” odpada.
+  2. Czy coś się zmienia co 3–5 s (miejsce, kadr, stan, decyzja)? Ta sama nieruchoma scena dłużej niż ~5 s = nuda.
+  3. Czy puenta wynika sama z sytuacji i jest zrozumiała bez dopowiadania? Jeśli trzeba ją tłumaczyć albo brzmi jak dopisany morał („wychodzi z umytymi zębami”) – odpada.
+  4. Czy historia zostałaby ciekawa, gdyby usunąć z niej aplikację? Aplikacja ma być narzędziem w tle, nie tematem.
+  5. Czy długość pasuje do pomysłu? Jedna sytuacja/żart (B): 7–12 s. Historia z rozwojem (A, C): do ~22 s. Słaby pomysł nie robi się lepszy od rozciągania.
+  6. Plansza końcowa: cała widoczna w ≤ 0,6 s i trwa 2–2,5 s, bez pustych klatek z pojedynczym napisem.
+  - Po renderze obejrzyj 8–10 klatek z całej długości i zapisz w commicie 1 zdanie krytyki: co jest najsłabsze. Jeśli to któryś z punktów 1–6 – popraw przed publikacją.
 - **Kierunek: dalej eksperymentuj** (Dawid, 24.11). Powyższa lista to wskazówki, nie szablon. Nie rób z każdej rolki mitu ani tej samej struktury. Szukaj nowych źródeł historii (eksperyment, anegdota, codzienna scenka, obserwacja), nowych kompozycji i nowych dźwięków. Więcej prób daje większą szansę, że coś siądzie. Wynik każdej próby wpisuj do tabeli lekcji.
 - Zatwierdzanie: pierwsze 3 rolki w nowym stylu Dawid zatwierdza przed publikacją (zadanie w panelu z linkiem do pliku; publikacja dopiero po jego „OK” w zakładce DLA CLAUDE). Potem publikacja automatyczna. Rytm: 3 rolki tygodniowo.
 - Zatwierdzone przez Dawida w nowym stylu: 3/3 (Pętla nawyku 18.11 – format A, canvas; Po klucz 21.11 – format B, HyperFrames; Klucz ma Ola 23.11 – format C, HyperFrames, v2 z poprawioną ręką). Od teraz publikacja automatyczna.
@@ -42,8 +50,8 @@ Powód zmiany: rolki 15–16.11 były tym samym szablonem z podmienionym tekstem
 
 ## Klucz z kodem kreskowym (od 26.11, polecenie Dawida) – WSPOMINAJ W KAŻDEJ ROLCE
 - Telefon bez NFC też wystarczy: kluczem może być kod kreskowy albo QR z dowolnej rzeczy w domu (np. pasta do zębów, książka, opakowanie herbaty) albo wydrukowany kod QR. Odblokowujesz, skanując go aparatem. Działa offline, aplikacja zapisuje tylko skrót kodu, nie jego treść.
-- Każda rolka od 27.11: wzmianka w opisie (szablon niżej) i na planszy końcowej. W samej historii tylko wtedy, gdy pasuje naturalnie (np. kluczem jest kod z książki na półce w innym pokoju). Kod nie musi być głównym motywem każdej rolki – różnorodność nadal obowiązuje.
-- Dobre motywy: „klucz, który już masz w domu”, wybór rzeczy, która zostaje daleko od kanapy, skan jako mały rytuał (dźwięk, ramka aparatu). Format D z nagraniem skanowania, gdy Dawid je dośle (`NAGRANIA.md`).
+- Każda rolka od 27.11: wzmianka w opisie (szablon niżej) i na planszy końcowej. To wystarcza. W samej historii kod może pojawić się najwyżej jako jeden krótki moment (np. książka z kodem na półce w innym pokoju), nigdy jako pokaz działania aplikacji.
+- **Nie rób rolki-reklamy funkcji** (lekcja „Pasta pilnuje” 30.11): żadnych sekwencji skanowania, ekranów „otwarte · 15 min”, powtarzania skanu. Pokaz skanowania tylko w formacie D z prawdziwym nagraniem Dawida (`NAGRANIA.md`).
 - Uczciwie: w trybie kodu jest poczekalnia awaryjna. Bez kodu pod ręką dostęp do aplikacji jest dopiero po 10 min czekania (zmiany ustawień ochrony po 15 min). Nie przedstawiaj trybu kodu jako „bez wyjścia”.
 
 ## Co aplikacja NAPRAWDĘ robi (wolno mówić)
@@ -84,7 +92,7 @@ Powód zmiany: rolki 15–16.11 były tym samym szablonem z podmienionym tekstem
 | 23.11 | Klucz ma Ola (C, mini-scenka, v2) | 165 (po 3 dniach) | 56% | śr. 6,1 s – najlepsza animacja jak dotąd (najmniej przewinięć, najdłużej oglądana); konkretna postać i zdanie-sytuacja z ukrytym uśmiechem na klatce 0 |
 | 25.11 | Maszt Odyseusza (A, mit + źródło, v2) | 167 (po 4 dniach; po ~1 dniu 133 / 54%) | 58% | śr. 6,6 s – najlepsze wyświetlenia z rolek v2 po Pętli; znana historia + ludzkie hasło „też nie ufał sobie” trzyma lepiej niż suchy diagram; przewinięcia z czasem wzrosły do poziomu Oli |
 | 27.11 | Pierwszy śnieg (C, mini-scenka + chwila sezonowa, v2) | 155 (po 4 dniach; po ~2 dniach 114 / 50,5%) | 56% | śr. 6,6 s – po 4 dniach na poziomie Masztu i Oli (przewinięcia z czasem rosną u wszystkich rolek v2 do ~56–58%); zdanie-kontrast na klatce 0 i prawdziwa chwila z życia trzymają, ale sufitem jest dziś ~150–170 wyświetleń organicznie |
-| 30.11 | Pasta pilnuje (B, POV + klucz z kodem kreskowym, v2) | 133 (po ~1 dniu) | 57% | śr. 5,7 s – start jak Maszt po 1 dniu (133), więc motyw kodu kreskowego nie zaszkodził zasięgowi; POV trzyma krócej niż historie A/C (6,6 s) – historia z narracją > sam żart z perspektywy |
+| 30.11 | Pasta pilnuje (B, POV + klucz z kodem kreskowym, v2) | 133 (po ~1 dniu) | 57% | śr. 5,7 s – start jak Maszt po 1 dniu (133), więc motyw kodu kreskowego nie zaszkodził zasięgowi; POV trzyma krócej niż historie A/C (6,6 s) – historia z narracją > sam żart z perspektywy. **Dawid (1.12): słaba** – nic się nie dzieje (15 s tej samej półki, bez człowieka), żart z perspektywy przedmiotu nie działa, wyszła reklama skanowania kodu, za długa i pusta końcówka → „Test jakości” w Kierunku v2 |
 
 ## Jak powstaje rolka (procedura dla zaplanowanego zadania)
 1. `npm ci` w katalogu głównym (ffmpeg, python3, numpy, scipy muszą być dostępne; doinstaluj pip install --break-system-packages, jeśli brak).
