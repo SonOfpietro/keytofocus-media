@@ -10,7 +10,7 @@ Repo z silnikiem animacji, muzyką i gotowymi rolkami dla Key to Focus. Zaplanow
 Powód zmiany: rolki 15–16.11 były tym samym szablonem z podmienionym tekstem („licznik ×18 → zegar → przycisk w klucz → odmowa → puenta”), wymuszony humor, bez emocji. Tego nie powtarzamy.
 - Inspiracja: konto dr Asi Wojsiat (neurobiolożka, @drjoanwojsiat) – spokój, rzetelność, jednolitość. Nie kopiujemy jej treści ani wyglądu, bierzemy spokojny, ludzki, naukowy ton.
 - Ton: szczery i ludzki, spokojny i estetyczny, edukacyjny; humor tylko naturalny, sytuacyjny – nigdy puenta na siłę.
-- Bohater: codzienna sytuacja widza i fizyczny klucz jako przyjemny gadżet (dotyk, dźwięk, satysfakcja).
+- Bohater: postać ze **stałej obsady** (sekcja niżej) w codziennej sytuacji widza; fizyczny klucz jako przyjemny gadżet (dotyk, dźwięk, satysfakcja).
 - Stałe (jednolitość): wyłącznie paleta ciemna zieleń + mięta (#3CFFB0, szałwia #96D6BC, tło #05120D) i spokojny rytm. Wszystko inne (format, kompozycja, historia) zmienia się z rolki na rolkę – różnorodność 7/10.
 - Rotacja formatów – nigdy ten sam dwa razy z rzędu, w każdych 4 kolejnych rolkach min. 3 różne:
   A) spokojna animacja-wyjaśnienie (diagram, jedna myśl, źródło),
@@ -40,6 +40,20 @@ Powód zmiany: rolki 15–16.11 były tym samym szablonem z podmienionym tekstem
 - Zatwierdzone przez Dawida w nowym stylu: 3/3 (Pętla nawyku 18.11 – format A, canvas; Po klucz 21.11 – format B, HyperFrames; Klucz ma Ola 23.11 – format C, HyperFrames, v2 z poprawioną ręką). Od teraz publikacja automatyczna.
 - Silniki: canvas (`reels/2026-11-18-petla-nawyku/reel.mjs`) albo HyperFrames (HTML/CSS/GSAP → wideo; wzorzec techniczny `reels/2026-11-21-po-klucz/`). HyperFrames działa w chmurze: `export HYPERFRAMES_BROWSER_PATH=/usr/bin/google-chrome`, GSAP i fonty lokalnie w `assets/` (bez CDN), `npx --yes hyperframes@0.8.157 check`, potem `render -o video_noaudio.mp4 -q delivery` (~50 s na 15 s filmu); klatki kontrolne wyciągasz ffmpegiem z renderu. Ostrzeżenia `nested_structure_needs_subcomposition` są niegroźne; cutmate (github.com/wisniewskib/cutmate) to montaż nagrań z mówieniem do kamery – przyda się, jeśli Dawid zacznie nagrywać siebie.
 - Materiał od Dawida: ok. 15 min nagrań tygodniowo (telefon, klucz, ręka, bez twarzy) – patrz lista ujęć w `NAGRANIA.md`.
+
+## Stała obsada (decyzja Dawida 3–4.12.2026) – OBOWIĄZUJE od rolki 7.12
+Cel: powtarzalne postacie, z którymi widz się utożsamia i które rozpoznaje jak bohaterów serialu (wzór: konta, gdzie ta sama postać wraca w każdej rolce).
+- **Trzy osobne postacie, niepowiązane ze sobą.** Nigdy nie występują razem, nie są rodziną, parą ani znajomymi. W rolce gra jedna z nich.
+  - **ON** (ok. 30 lat): rozczochrane włosy, zarost, bluza z kapturem. Świat: kawalerka – biurko do pracy z domu, kanapa wieczorem, łóżko o 1:00, kuchnia.
+  - **ONA** (ok. 25 lat): jaśniejsze włosy w koku, golf, kolczyki-kółka. Świat: pokój we wspólnym mieszkaniu – nauka, ambitne plany, tramwaj, siłownia.
+  - **DZIECKO** (ok. 7 lat): duża głowa, dwa sterczące kosmyki, koszulka w paski. Świat: szkoła, plac zabaw, swój pokój, nuda, z której rodzą się zabawy. **Nie ma telefonu ani tabletu.** Historie: jak dziecko widzi świat i dorosłych, ciekawość, nauka ze źródłem (np. test marshmallow). Nigdy nie sugeruj, że aplikacja jest dla dzieci albo do kontroli rodzicielskiej.
+- Bez imion na ekranie (widz ma widzieć w postaci siebie).
+- **Wygląd tylko z `engine/cast/cast.mjs`** (wzór: `engine/cast/obsada.png`). `castSVG(kto, {pose, expr, seat})` zwraca SVG; pozy: stand, phone, reach, shrug, point, sit, sitphone; miny: neutral, happy, surprised, tired, focused, sheepish, down, thinking; seat: couch | chair. Nie przerysowuj postaci, nie zmieniaj twarzy, fryzur ani ubrań. Brakującą pozę dodaj do `POSES` w cast.mjs (ten sam szkielet) i zacommituj – nie rysuj postaci od zera w rolce.
+  - canvas: `const img = await loadImage(Buffer.from(castSVG(...)))`, potem `drawImage`. HyperFrames: wstaw SVG do HTML (lub zapisz jako pliki w `assets/`) i przełączaj pozy/miny opacity w czasie.
+  - Ruch: oddech (skala Y 1,00–1,01), mrugnięcie (krótko mina z zamkniętymi oczami, np. happy/down), przejścia między pozami (krótkie przenikanie), przesuwanie całej postaci. Tło, meble i rekwizyty rysujesz wokół postaci w danej rolce.
+- Postać duża, z przodu, w centrum, twarz czytelna: ok. 40–55% wysokości kadru (poza planszami tekstu i planszą końcową).
+- Rotacja: nie ta sama postać dwa razy z rzędu; w każdych 6 rolkach każda postać min. raz. Format A może użyć postaci jako ilustracji, format D (nagrania Dawida) – bez postaci.
+- Test jakości (punkt 1) jest spełniony tylko wtedy, gdy postać ma zamiar i emocję – sama obecność postaci nie wystarcza.
 
 ## Akceptacja i publikacja (zadanie zaplanowane „KTF rolka Instagram”)
 - Rytm publikacji: pon 18:30, śr 19:00, pt 18:00 (Europe/Warsaw). Zadanie startuje nd–pt o 14:43.
@@ -94,6 +108,7 @@ Powód zmiany: rolki 15–16.11 były tym samym szablonem z podmienionym tekstem
 | 27.11 | Pierwszy śnieg (C, mini-scenka + chwila sezonowa, v2) | 155 (po 4 dniach; po ~2 dniach 114 / 50,5%) | 56% | śr. 6,6 s – po 4 dniach na poziomie Masztu i Oli (przewinięcia z czasem rosną u wszystkich rolek v2 do ~56–58%); zdanie-kontrast na klatce 0 i prawdziwa chwila z życia trzymają, ale sufitem jest dziś ~150–170 wyświetleń organicznie |
 | 30.11 | Pasta pilnuje (B, POV + klucz z kodem kreskowym, v2) | 135 (po 3 dniach; po ~1 dniu 133) | 57% | śr. 5,7 s – start jak Maszt po 1 dniu (133), więc motyw kodu kreskowego nie zaszkodził zasięgowi; POV trzyma krócej niż historie A/C (6,6 s) – historia z narracją > sam żart z perspektywy. **Dawid (1.12): słaba** – nic się nie dzieje (15 s tej samej półki, bez człowieka), żart z perspektywy przedmiotu nie działa, wyszła reklama skanowania kodu, za długa i pusta końcówka → „Test jakości” w Kierunku v2 |
 | 02.12 | Zakryta pianka (A, eksperyment + źródło, v2) | 151 (po ~1 dniu) | 42% | śr. 9,2 s – najlepszy start ze wszystkich rolek (najmniej przewinięć, najdłużej oglądana; Maszt po 1 dniu: 133 / 54%); znany eksperyment z dziećmi (Mischel, Stanford) + ludzki szczegół na środku („jedna dziewczynka po prostu zasnęła”) + puenta wynikająca z historii („Raczej przykrywka.”); pierwsza rolka po „Teście jakości” – postać z zamiarem i zmiana co 3–5 s działają |
+| 04.12 | Gitara w kącie (C, mini-scenka, v2) | (liczby dopisze kolejne uruchomienie) | – | **Dawid (4.12): „zrobiła robotę” – zasięg i polubienia.** Co zadziałało: odzyskana pasja zamiast samego problemu (zakurzona gitara), hasło-kontrast na klatce 0 („Gitara czekała trzy lata. Telefon – ani sekundy.”), postęp w czasie (dzień 2 → 5 → 9 → 12), cichy żart z historii na końcu (kartka od sąsiada), dźwięk z historii (gitara coraz pewniejsza) |
 
 ## Jak powstaje rolka (procedura dla zaplanowanego zadania)
 1. `npm ci` w katalogu głównym (ffmpeg, python3, numpy, scipy muszą być dostępne; doinstaluj pip install --break-system-packages, jeśli brak).
