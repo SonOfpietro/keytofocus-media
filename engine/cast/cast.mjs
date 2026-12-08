@@ -39,6 +39,9 @@ const POSES = {
   point:  { l: [-0.62, 0.02], r: [0.62, -0.78], tilt: 0.03, finger: true },
   sit:    { l: [-0.55, 0.25], r: [0.55, 0.25], tilt: 0, sit: true },
   sitphone: { l: [-0.14, -0.6], r: [0.10, -0.64], tilt: 0.1, sit: true, phone: true, look: 'down' },
+  hold:   { l: [-0.16, -0.26], r: [0.16, -0.26], tilt: 0.04 },                 // obie dłonie przed sobą (talerz, kubek, książka)
+  call:   { l: [-0.62, 0.02], r: [0.5, -1.36], tilt: 0.12, call: true },      // telefon przy uchu (rozmowa)
+  sitcall: { l: [-0.5, 0.3], r: [0.5, -1.36], tilt: 0.12, sit: true, call: true },
 };
 
 const EXPR = {
@@ -151,6 +154,24 @@ function seatSVG(kind, C) {
   return '';
 }
 
+// Łańcuch ramienia (bark → łokieć → dłoń) wg celu pozy; wspólne dla rysowania i castHands.
+function armChain(C, pose) {
+  const sitDrop = pose.sit ? (C.hipY * -0.36) : 0, shY = C.shY + sitDrop, sw = C.shW / 2, scale = C.upper + C.fore;
+  return [[-1, 'l'], [1, 'r']].map(([side, key]) => {
+    const S = [side * (sw - 14), shY + 22], t = pose[key];
+    // t[1]: 0 = ręka wzdłuż ciała (dłoń na wysokości bioder), ujemne = w górę
+    const T = [t[0] * scale, shY + 22 + scale * 0.92 + t[1] * scale];
+    const [El, H] = ik(S, T, C.upper, C.fore, side);
+    return { S, El, H };
+  });
+}
+
+// Pozycje dłoni w układzie postaci (stopy w 0,0) – do przyczepiania rekwizytów w rolce.
+export function castHands(who, pose = 'stand') {
+  const [l, r] = armChain(CAST[who], POSES[pose]);
+  return { l: l.H, r: r.H };
+}
+
 export function castSVG(who, opts = {}) {
   const C = CAST[who];
   if (!C) throw new Error(`Nieznana postać: ${who}`);
@@ -161,7 +182,7 @@ export function castSVG(who, opts = {}) {
   const r = C.headR, sw = C.shW / 2, hw = C.hipW / 2;
   const glow = !!pose.phone;
   const uid = opts.id || `c${++UID}`;
-  let s = '';
+  let s = '', phone = '';
   s += `<defs><radialGradient id="glowFace-${uid}" cx="50%" cy="80%" r="60%"><stop offset="0" stop-color="${P.mint}" stop-opacity=".38"/><stop offset="1" stop-color="${P.mint}" stop-opacity="0"/></radialGradient></defs>`;
   s += seatSVG(opts.seat, { hipY });
 
@@ -198,22 +219,20 @@ export function castSVG(who, opts = {}) {
   if (C.turtleneck) s += `<rect x="${f(-r * .42)}" y="${f(shY - 22)}" width="${f(r * .84)}" height="34" rx="14" fill="${C.top}" stroke="${P.sage}" stroke-opacity=".9" stroke-width="3"/>`;
 
   // ręce (IK); dłonie jako koła
-  const scale = C.upper + C.fore;
   const hands = [];
   let arms = '';
-  for (const [side, key] of [[-1, 'l'], [1, 'r']]) {
-    const S = [side * (sw - 14), shY + 22];
-    const t = pose[key];
-    const T = [t[0] * scale, shY + 22 + (t[1] + 1) * scale * 0.9 - scale * 0.9 + (t[1] >= 0 ? scale * .02 : 0)];
-    // t[1]: 0 = ręka wzdłuż ciała (dłoń na wysokości bioder), ujemne = w górę
-    T[1] = shY + 22 + scale * 0.92 + t[1] * scale;
-    const [El, H] = ik(S, T, C.upper, C.fore, side);
+  for (const { S, El, H } of armChain(C, pose)) {
     arms += limb([S, El, H], C.kid ? 26 : 32, C.top);
     hands.push(H);
   }
+  // telefon przy uchu (pozy call / sitcall) – trzymany prawą dłonią
+  if (pose.call) {
+    const H = hands[1], pw = C.kid ? 30 : 36, ph = C.kid ? 60 : 72;
+    phone += `<g transform="translate(${f(H[0] - 8)} ${f(H[1] - 22)}) rotate(14)"><rect x="${f(-pw / 2)}" y="${f(-ph / 2)}" width="${pw}" height="${ph}" rx="9" fill="${P.bg0}" stroke="${P.sage}" stroke-width="3"/>` +
+      `<rect x="${f(-pw / 2 + 4)}" y="${f(-ph / 2 + 6)}" width="${pw - 8}" height="${ph - 12}" rx="5" fill="${P.mint}" opacity=".55"/></g>`;
+  }
 
   // telefon w dłoniach
-  let phone = '';
   if (pose.phone) {
     const hx = (hands[0][0] + hands[1][0]) / 2, hy = (hands[0][1] + hands[1][1]) / 2;
     const pw = C.kid ? 44 : 56, ph = C.kid ? 78 : 98;
