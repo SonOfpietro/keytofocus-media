@@ -553,8 +553,8 @@ function endCard(c, t) {
   keyGlyph(c, cx + 4, cy + 4, 72, MINT, 1);
   const rise = k => ease(prog(lt, -.2 + k * .08, .3 + k * .08));
   text(c, 'Key to Focus', CX, 990, 'M8', 84, INK, 1);
-  text(c, 'Szukam testerów', CX, 1110, 'M8', 62, MINT, rise(0));
-  text(c, 'Android 8+ · bezpłatnie', CX, 1180, 'M4', 40, SAGE, rise(1));
+  text(c, 'Wkrótce w Google Play', CX, 1110, 'M8', 56, MINT, rise(0));
+  text(c, 'Android 8+', CX, 1180, 'M4', 40, SAGE, rise(1));
   text(c, 'NFC albo kod kreskowy', CX, 1240, 'M4', 40, SAGE, rise(2));
   const pp = rise(3);
   rr(c, CX - 170, 1296, 340, 88, 44); c.fillStyle = rgba(MINT, .12 * pp); c.fill(); c.strokeStyle = rgba(MINT, pp); c.lineWidth = 3; c.stroke();
