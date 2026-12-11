@@ -3,7 +3,7 @@
 Repo z silnikiem animacji, muzyką i gotowymi rolkami dla Key to Focus. Zaplanowane zadania Claude robią tu rolki i publikują je przez Metricool. Wszystko w tym repo jest publiczne: żadnych sekretów, tokenów ani kodu aplikacji.
 
 ## Cel i odbiorca
-- Cel: rekrutacja testerów zamkniętego testu Google Play (Android). Tylko ruch organiczny, bez reklam. Mamy zachęcać, nie zniechęcać.
+- **Cel od 11.12.2026 (Dawid): skłonić do zainstalowania i używania Key to Focus.** Rekrutacja testerów zakończona – nigdzie nie piszemy „Szukam testerów” ani „testy są bezpłatne”. Aplikacja wychodzi w Google Play jako płatna (7 dni za darmo, potem subskrypcja roczna albo zakup na zawsze). Tylko ruch organiczny, bez reklam. Mamy zachęcać, nie zniechęcać.
 - Odbiorca: Polacy, którzy odruchowo sięgają po telefon. Język polski, naturalny, konkretny.
 
 ## Kierunek v2 (ankieta Dawida, 18.11.2026) – OBOWIĄZUJE
@@ -62,9 +62,36 @@ Cel: powtarzalne postacie, z którymi widz się utożsamia i które rozpoznaje j
 - Po OK: createScheduledPost, `status: "zaplanowana"` + metricool_id w history.json, licznik w tym pliku +1, zadanie w panelu `done`.
 - Od 3/3: produkcja od razu planuje post na następny dzień (bez zadania w panelu), publikacja tylko sprawdza, że post jest w Metricool.
 
+## Status wydania i wezwanie do działania – SPRAWDŹ NA STARCIE KAŻDEGO URUCHOMIENIA
+**STATUS: PRZED PUBLIKACJĄ** (stan 11.12.2026: wersja płatna 1.0.0 gotowa, Google rozpatruje dostęp do produkcji i wydanie; termin nieznany, szacunek 18–25.12).
+- Sprawdzenie: WebFetch `https://play.google.com/store/apps/details?id=app.keytofocus`. Zmień status na **PO PUBLIKACJI (data)** tylko wtedy, gdy strona publicznie pokazuje kartę Key to Focus (nazwa, opis, cena lub przycisk instalacji) albo gdy Dawid napisze o publikacji w panelu (DLA CLAUDE). Błąd, 404 albo „nie znaleziono” = nadal PRZED. Po zmianie: zacommituj ten plik i dodaj w panelu zadanie „Zmień link w bio na sklep Google Play”.
+- **PRZED PUBLIKACJĄ:**
+  - Plansza końcowa: logo, „Key to Focus”, „Wkrótce w Google Play”, „Android 8+”, „NFC albo kod kreskowy”, „link w bio” (wzór: `reels/2026-12-11-to-sie-ponudz/` v2).
+  - Opis, 3. akapit: „Key to Focus już wkrótce w Google Play. Android 8+, z NFC albo bez – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Więcej: link w bio.”
+  - Bez daty premiery, bez cen, bez „pobierz/zainstaluj teraz”.
+- **PO PUBLIKACJI:**
+  - Pierwsza rolka po publikacji = premiera: spokojnie i konkretnie, co to jest, jak zacząć (klucz z rzeczy w domu albo wydruk), 7 dni za darmo, link w bio. Bez fajerwerków i „tylko dziś”.
+  - Plansza końcowa: logo, „Key to Focus”, „Już w Google Play”, „7 dni za darmo”, „link w bio”.
+  - Opis, 3. akapit: „Key to Focus jest w Google Play: 7 dni za darmo, potem subskrypcja roczna albo zakup na zawsze – subskrypcję anulujesz w Google Play w każdej chwili. Android 8+, z NFC albo bez. Link w bio.” Ceny (59,99 zł rocznie, 119,99 zł na zawsze) podawaj tylko wtedy, gdy zgadzają się z kartą sklepu.
+- Zawsze: bez odliczania, fałszywych promocji i straszenia („ostatnia szansa”). Aplikacja jest płatna – nigdy „darmowa” ani „bezpłatnie” (wyjątek: „7 dni za darmo”).
+
+## Co ma skłaniać do używania (od 11.12.2026)
+Widz ma po rolce pomyśleć „chcę tak mieć” i wiedzieć, jak zacząć. Test jakości nadal obowiązuje – żadnych rolek-reklam.
+- **Główny nurt (ok. 2 z 3 rolek): historia postaci z obsady, w której klucz oddaje jej kawałek życia** – wzór „Gitara w kącie” (rekord konta: 1396 wyświetleń, 30% przewinięć). Puenta pokazuje zysk (pasja, rozmowa, sen, nuda, która staje się pomysłem), a nie samą walkę z telefonem.
+- **Ok. 1 z 3 rolek: jedna konkretna rzecz z aplikacji pokazana jako korzyść albo odpowiedź na obawę przed zakupem.** Jedna rzecz na rolkę, w sytuacji postaci albo jako format D. Tematy:
+  - „Muszę kupić tag?” – nie: kod kreskowy z rzeczy w domu albo własny kod QR do wydruku (dwie kopie, jedna zapasowa).
+  - „Co, jeśli zgubię klucz?” – tag NFC / YubiKey: godzina oczekiwania i nowy klucz, bez utraty historii; kod-klucz: poczekalnia 10 min w skanerze. Wyjście jest, ale trudniejsze niż wstać po klucz.
+  - Klucz zamiast PIN-u: PIN wpisujesz z pamięci w sekundę, klucz w innym pokoju daje chwilę na decyzję.
+  - Odzyskany czas: porównanie z własną średnią sprzed Key to Focus (nie z innymi ludźmi), podsumowanie tygodnia w poniedziałek.
+  - Klucz dnia: każde 30 minut z ochroną to ząbek, 7 ząbków to gotowy klucz; seria dni i cel tygodnia. Klucz rośnie – nie „topnieje”, bez straszenia utratą.
+  - „Twoja umowa”: własne słowa na ekranie blokady.
+  - Prywatność: bez konta, bez dostępu do internetu, dane zostają na telefonie.
+  - Od 1.01 (jeśli aplikacja będzie już w sklepie): „Nowy rok, czysta tablica” – postanowienie jako mały krok (pierwsze 30 minut), bez „tym razem musisz”.
+- **Prawdziwe ekrany:** `engine/screens/pl/01–09` to zrzuty z karty sklepu (1080×1920, stan demonstracyjny): Start z kluczem dnia, ekran blokady, odblokowanie, lista aplikacji, harmonogram, Skupienie, ochrona przed odinstalowaniem, prywatność, wybór klucza (z „Utwórz własny kod QR do wydruku”). Używaj ich w ramce telefonu zamiast rysować własny interfejs aplikacji. Liczby na nich to przykład – nie podawaj ich jako wyniku prawdziwego użytkownika (mały dopisek „przykład”, gdy liczba jest tematem).
+
 ## Klucz z kodem kreskowym (od 26.11, polecenie Dawida) – WSPOMINAJ W KAŻDEJ ROLCE
 - Telefon bez NFC też wystarczy: kluczem może być kod kreskowy albo QR z dowolnej rzeczy w domu (np. pasta do zębów, książka, opakowanie herbaty) albo wydrukowany kod QR. Odblokowujesz, skanując go aparatem. Działa offline, aplikacja zapisuje tylko skrót kodu, nie jego treść.
-- Każda rolka od 27.11: wzmianka w opisie (szablon niżej) i na planszy końcowej. To wystarcza. W samej historii kod może pojawić się najwyżej jako jeden krótki moment (np. książka z kodem na półce w innym pokoju), nigdy jako pokaz działania aplikacji.
+- Każda rolka od 27.11: wzmianka w opisie (szablon niżej) i na planszy końcowej (przed publikacją). To wystarcza. W samej historii kod może pojawić się najwyżej jako jeden krótki moment (np. książka z kodem na półce w innym pokoju), nigdy jako pokaz działania aplikacji.
 - **Nie rób rolki-reklamy funkcji** (lekcja „Pasta pilnuje” 30.11): żadnych sekwencji skanowania, ekranów „otwarte · 15 min”, powtarzania skanu. Pokaz skanowania tylko w formacie D z prawdziwym nagraniem Dawida (`NAGRANIA.md`).
 - Uczciwie: w trybie kodu jest poczekalnia awaryjna. Bez kodu pod ręką dostęp do aplikacji jest dopiero po 10 min czekania (zmiany ustawień ochrony po 15 min). Nie przedstawiaj trybu kodu jako „bez wyjścia”.
 
@@ -74,11 +101,15 @@ Cel: powtarzalne postacie, z którymi widz się utożsamia i które rozpoznaje j
 - Klucz (tag albo rzecz z kodem) można odłożyć w innym miejscu, więc trzeba po niego wstać.
 - Na ekranie blokady nie ma przycisku „jeszcze chwilę” / odroczenia. (Wyjątek: poczekalnia 10 min w trybie kodu kreskowego – patrz wyżej.)
 - Harmonogram blokady, czas dostępu po odblokowaniu, opcjonalna ochrona przed odinstalowaniem (administrator urządzenia).
-- Testy są bezpłatne. Zgłoszenia: link w bio (keytofocus.pl/#testy).
+- Odzyskany czas (opcjonalny dostęp do danych o użyciu): czas w aplikacjach z listy porównany z Twoją średnią sprzed Key to Focus; tylko dzienne sumy, tylko na telefonie. Opcjonalne podsumowanie tygodnia w poniedziałek.
+- Klucz dnia (30 min z ochroną = ząbek, 7 ząbków = klucz), seria dni, cel tygodnia, Twoja umowa, widżety.
+- Własny kod QR do wydruku jako klucz. Zgubiony tag/YubiKey: godzina oczekiwania i zapis nowego klucza bez utraty historii.
+- Bez konta, bez dostępu do internetu, dane na telefonie. Ustawienia systemu nigdy nie są blokowane.
+- Model płatności: 7 dni za darmo przez Google Play, potem subskrypcja roczna albo zakup na zawsze; ochrona działa z aktywnym planem. Mówić o tym wolno dopiero PO PUBLIKACJI (sekcja „Status wydania”).
 
 ## Czego NIE mówić
 - „Nie da się obejść”, „niemożliwe do wyłączenia” – aplikacja sama pisze, że to dodatkowa bariera, nie blokada nie do obejścia.
-- „Dostępna w Google Play”, „pobierz teraz” – nie jest publicznie dostępna.
+- PRZED PUBLIKACJĄ: „dostępna w Google Play”, „pobierz teraz”, data premiery, ceny. Zawsze: „Szukam testerów”, „testy bezpłatne”, „darmowa aplikacja”.
 - Statystyki bez źródła (ile razy dziennie, ile godzin), obietnice zdrowotne, „wyleczysz uzależnienie”.
 - Blokowanie samych Reels/Shorts – blokuje się całą aplikację.
 - Logotypy i wierne kopie interfejsu Instagrama/TikToka/Google, prawdziwe osoby, cudza muzyka.
@@ -88,7 +119,7 @@ Cel: powtarzalne postacie, z którymi widz się utożsamia i które rozpoznaje j
 - **Klatka 0 musi być od razu czytelna**: hasło wprowadzające widoczne bez animacji „dekodowania” i bez glitchu. (Rolka „14 kroków” miała rozsypany tekst na starcie i 67% przewinięć w 3 s.)
 - Plansza tekstu: maks. ~6 słów, min. ~1,2 s na przeczytanie.
 - Bezpieczna strefa tekstu: x 90–850, y 230–1440 (prawa krawędź i dół zajęte przez UI Instagrama).
-- Ostatnia plansza (styl v2): logo, „Key to Focus”, „Szukam testerów”, „Android 8+ · bezpłatnie”, „NFC albo kod kreskowy”, „link w bio”.
+- Ostatnia plansza (styl v2): wg sekcji „Status wydania” (przed publikacją: „Wkrótce w Google Play”; po: „Już w Google Play” + „7 dni za darmo”).
 - Muzyka i efekty tylko syntezowane w kodzie (numpy/scipy), zsynchronizowane z wydarzeniami z timeline.json. Nigdy cudzych utworów.
 - Styl: patrz „Kierunek v2” – ciemna zieleń + mięta, spokojny ruch, fonty Manrope + JetBrains Mono (engine/fonts). Unbounded/Chakra Petch i futurystyczny HUD tylko jako rzadki akcent formatu A, nigdy jako szablon.
 
@@ -137,7 +168,7 @@ Cel: powtarzalne postacie, z którymi widz się utożsamia i które rozpoznaje j
 
 <1–2 zdania: jak działa Key to Focus – tylko fakty z sekcji „wolno”>
 
-Szukam testerów: Android 8+. Bez NFC też – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Testy są bezpłatne. Zgłoszenia: link w bio.
+<akapit wezwania wg sekcji „Status wydania” – przed albo po publikacji>
 
 <pytanie do widza, na które łatwo odpowiedzieć>
 
