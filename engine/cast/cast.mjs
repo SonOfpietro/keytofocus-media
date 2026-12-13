@@ -44,6 +44,7 @@ const POSES = {
   sitcall: { l: [-0.5, 0.3], r: [0.5, -1.36], tilt: 0.12, sit: true, call: true },
   sitreach: { l: [-0.55, 0.25], r: [0.72, -1.38], tilt: -0.06, sit: true },     // siedząc, prawa ręka w górę
   draw:   { l: [-0.62, 0.02], r: [0.85, -0.25], tilt: 0.05 },                  // prawa ręka w bok na wysokości pasa (rysuje, pisze na ścianie/kartonie)
+  book:   { l: [-0.6, -0.42], r: [0.6, -0.42], tilt: 0.1, look: 'down' },      // obie dłonie szerzej przed sobą (otwarta książka, gazeta), wzrok w dół
 };
 
 const EXPR = {
