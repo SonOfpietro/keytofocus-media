@@ -266,5 +266,26 @@
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7991235&openWithPostUuid=-7241013571158390800",
     "url": "https://www.instagram.com/reel/Dg0PLSVg7HH/",
     "note": "v2 11.12: plansza końcowa „Wkrótce w Google Play” i opis bez „Szukam testerów” (koniec rekrutacji testerów)"
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "tylko-zeskanowac",
+    "hook": "214 zapisanych przepisów. Ugotowane: zero.",
+    "theme": "wieczór ON w kawalerce: 19:30 na kanapie zapisuje kolejne rolki z przepisami, burczy w brzuchu → 19:31 „Przepis? W rolce. Rolka? Na klucz.” – prawdziwy ekran blokady Key to Focus w ramce telefonu → 19:32 klucz to kod kreskowy z książki kucharskiej na półce w aneksie (podpis „KLUCZ”); sięga po nią, żeby ją zeskanować, otwiera i czyta – „Miałem ją tylko zeskanować.” → 20:40 miska zupy, telefon ekranem w dół na blacie, książka na podstawce: „Ugotowane: jeden. Z książki.”; korzyść „nie musisz kupować tagu” w historii, bez pokazu skanowania; dźwięk: elektryczne pianino FM w F-dur (Fmaj7 → Dm7, „nie tędy” C5→A4 przy blokadzie, arpeggio przy uśmiechu, kadencja B♭maj7 → C → F), burczenie w brzuchu, kartkowanie, krojenie zza kadru, brzęk łyżki",
+    "format": "B (jedna sytuacja + ludzki żart, styl v2, canvas)",
+    "cast": "ON",
+    "file": "media/2026-12-14-tylko-zeskanowac.mp4",
+    "cover": "media/2026-12-14-tylko-zeskanowac.jpg",
+    "videoCoverMilliseconds": 1500,
+    "duration": 13.3,
+    "publication": "2026-12-14T18:30:00+01:00",
+    "approved_by_dawid": false,
+    "auto": true,
+    "status": "zaplanowana",
+    "caption": "214 zapisanych przepisów z rolek, ugotowanych – zero. Wieczorem przepis był w rolce, Instagram na klucz, a kluczem jest kod kreskowy z książki kucharskiej – miałem ją tylko zeskanować.\n\nKey to Focus blokuje wybrane aplikacje, a dostęp na ustalony czas daje dopiero fizyczny klucz. Nie musi to być tag NFC: wystarczy kod kreskowy z rzeczy, którą masz w domu, zeskanowany aparatem.\n\nKey to Focus już wkrótce w Google Play. Android 8+, z NFC albo bez – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Więcej: link w bio.\n\nIle przepisów masz zapisanych, a ile już ugotowanych?\n\n#KeyToFocus #mniejscrollowania #cyfrowenawyki #skupienie #Android",
+    "metricool_id": 466268613,
+    "metricoolUuid": "5459837706485450258",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7991235&openWithPostUuid=5459837706485450258",
+    "release_status": "PRZED PUBLIKACJĄ"
   }
 ]
