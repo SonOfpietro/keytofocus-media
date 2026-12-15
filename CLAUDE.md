@@ -125,6 +125,6 @@ Trzy osobne postacie, niepowiązane ze sobą (nigdy razem, nie są rodziną ani 
 |---|---|---|---|---|
 | 04.12 | Gitara w kącie (C, ON) | 1396 | 30% | wzór |
 | 07.12 | Od poniedziałku (A, ON) | 114 | 60% | frazes na start |
-| 09.12 | Bez powodu (B, ONA) | 213 (1 dzień) | 36% | ciepłe zdanie z życia |
-| 11.12 | To się ponudź (C, DZIECKO) | – | – | Dawid: „dramat”, brak aplikacji |
+| 09.12 | Bez powodu (B, ONA) | 320 (6 dni) | 35% | ciepłe zdanie z życia |
+| 11.12 | To się ponudź (C, DZIECKO) | 143 (4 dni) | 36% | widzowie zostają (śr. 10,2 s), ale bez aplikacji w historii nie sprzedaje – Dawid: „dramat” |
 | 14.12 | Miałem ją tylko zeskanować (B, ON) | – | – | Dawid: „bełkot”, za skomplikowana |
