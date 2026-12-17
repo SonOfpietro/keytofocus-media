@@ -124,7 +124,8 @@ Trzy osobne postacie, niepowiązane ze sobą (nigdy razem, nie są rodziną ani 
 | data | rolka | wyświetlenia | przewinięcia w 3 s | wniosek |
 |---|---|---|---|---|
 | 04.12 | Gitara w kącie (C, ON) | 1396 | 30% | wzór |
-| 07.12 | Od poniedziałku (A, ON) | 114 | 60% | frazes na start |
+| 07.12 | Od poniedziałku (A, ON) | 116 | 60% | frazes na start |
 | 09.12 | Bez powodu (B, ONA) | 320 (6 dni) | 35% | ciepłe zdanie z życia |
 | 11.12 | To się ponudź (C, DZIECKO) | 143 (4 dni) | 36% | widzowie zostają (śr. 10,2 s), ale bez aplikacji w historii nie sprzedaje – Dawid: „dramat” |
 | 14.12 | Miałem ją tylko zeskanować (B, ON) | – | – | Dawid: „bełkot”, za skomplikowana |
+| 16.12 | Szalik (C, ONA) | – | – | zatwierdzona przez Dawida, wychodzi 17.12 19:00; 17.12 Metricool bez zmian dla 4–11.12, 14.12 brak w statystykach |

@@ -313,5 +313,29 @@
     },
     "metricool_id": 472353018,
     "note": "Akceptacja Dawida 17.12 (OK w czacie); środa minęła bez OK, więc publikacja w czwartek 19:00"
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "obok-parku",
+    "hook": "Mieszkam obok parku. Nigdy tam nie byłem.",
+    "summary": "On sięga po telefon, klucz wisi przy drzwiach, więc wychodzi na spacer.",
+    "theme": "wieczór ON w kawalerce, za oknem park w śniegu → odruchowo sięga po telefon → duża kłódka i „Zablokowane” (Instagram) → klucz (tag NFC) wisi na haczyku tuż przy drzwiach wejściowych; podchodzi, patrzy na drzwi: „Skoro już wstałem, wyjdę na chwilę.” → wychodzi z bloku w śnieg → Dzień 3 (sam, ławka, latarnia), 7 (pies na smyczy, właścicielka poza kadrem, zaczepia go; zdziwienie → uśmiech), 14 (pies skacze z radości) → pod blokiem pies siedzi i czeka, drzwi się otwierają: „Pies sąsiadki już na mnie czeka.”; nowe pozy chodu walk1/walk2 w cast.mjs; dźwięk: kroki w śniegu w rytmie chodu, walking bass pizzicato w B-dur na każdym kroku, czelesta FM, brzęk klucza, drzwi i powiew zimy, adresówka i krótkie „hau”, E♭maj7 → F → B♭ przy wyjściu z bloku",
+    "format": "C (ilustrowana mini-scenka, styl v2, canvas)",
+    "cast": "ON",
+    "file": "media/2026-12-18-obok-parku.mp4",
+    "cover": "media/2026-12-18-obok-parku.jpg",
+    "videoCoverMilliseconds": 1000,
+    "duration": 17.5,
+    "publication": "2026-12-18T18:00:00+01:00",
+    "approved_by_dawid": false,
+    "auto": true,
+    "status": "czeka",
+    "caption": "Mieszkam obok parku, a nigdy w nim nie byłem. Odkąd klucz do Instagrama wisi przy drzwiach, częściej wychodzę na spacer, niż wchodzę na Instagram – a pies sąsiadki już czeka na mnie pod blokiem.\n\nKey to Focus blokuje wybrane aplikacje, a dostęp na ustalony czas dostajesz dopiero po użyciu fizycznego klucza: przyłożeniu tagu NFC albo zeskanowaniu kodu kreskowego z dowolnej rzeczy. Klucz zostawiasz daleko, więc żeby poscrollować, trzeba wstać.\n\nKey to Focus już wkrótce w Google Play. Android 8+, z NFC albo bez – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Więcej: link w bio.\n\nCo masz pod nosem, a wciąż nie masz na to czasu?\n\n#KeyToFocus #mniejscrollowania #cyfrowenawyki #skupienie #Android",
+    "release_status": "PRZED PUBLIKACJĄ",
+    "post_check": {
+      "o_czym": "On sięga po telefon, klucz wisi przy drzwiach, więc wychodzi na spacer.",
+      "plansze_jak_opowiesc": "tak – „Mieszkam obok parku. Nigdy tam nie byłem. Klucz do Instagrama wisi przy drzwiach. Skoro już wstałem, wyjdę na chwilę. Dzień 3 → 7 → 14. Pies sąsiadki już na mnie czeka.”",
+      "telefon_czytelny": "tak – własny ekran w zbliżeniu: duża kłódka, „Zablokowane” 78 px, „Instagram” 48 px"
+    }
   }
 ]

@@ -46,6 +46,9 @@ const POSES = {
   draw:   { l: [-0.62, 0.02], r: [0.85, -0.25], tilt: 0.05 },                  // prawa ręka w bok na wysokości pasa (rysuje, pisze na ścianie/kartonie)
   book:   { l: [-0.6, -0.42], r: [0.6, -0.42], tilt: 0.1, look: 'down' },      // obie dłonie szerzej przed sobą (otwarta książka, gazeta), wzrok w dół
   sithold: { l: [-0.26, -0.44], r: [0.26, -0.44], tilt: 0.08, sit: true },     // siedząc, obie dłonie przed sobą (robótka na drutach, kubek, książka)
+  // chód: dwie fazy kroku do przełączania co ~0,3 s (prawa / lewa noga uniesiona, ręce w przeciwfazie) + przesuwanie postaci w rolce
+  walk1:  { l: [-0.58, -0.05], r: [0.66, 0.05], tilt: 0.02, stride: 1 },
+  walk2:  { l: [-0.66, 0.05], r: [0.58, -0.05], tilt: -0.02, stride: -1 },
 };
 
 const EXPR = {
@@ -196,6 +199,18 @@ export function castSVG(who, opts = {}) {
       const kx = k * (hw * .52);
       s += limb([[kx * .9, hipY + 10], [kx * 1.08, hipY + 46]], C.legW * 1.3, C.pants); s += limb([[kx * 1.08, hipY + 46], [kx * 1.1, -26]], C.legW, C.pants);
       s += `<ellipse cx="${f(kx * 1.15)}" cy="-14" rx="${f(C.legW * .72)}" ry="${f(C.legW * .34)}" fill="${C.shoe}" stroke="${P.sage}" stroke-opacity=".6" stroke-width="3"/>`;
+    }
+  } else if (pose.stride) {
+    // krok: noga po stronie `stride` uniesiona i zgięta w kolanie, druga stoi
+    for (const k of [-1, 1]) {
+      const kx = k * (hw * .5), up = k === pose.stride;
+      if (up) {
+        s += limb([[kx, hipY], [kx * 1.22, hipY * .46], [kx * 1.02, -58]], C.legW, C.pants);
+        s += `<ellipse cx="${f(kx * 1.1)}" cy="-46" rx="${f(C.legW * .74)}" ry="${f(C.legW * .34)}" fill="${C.shoe}" stroke="${P.sage}" stroke-opacity=".6" stroke-width="3"/>`;
+      } else {
+        s += limb([[kx, hipY], [kx * 1.04, -24]], C.legW, C.pants);
+        s += `<ellipse cx="${f(kx * 1.12)}" cy="-12" rx="${f(C.legW * .74)}" ry="${f(C.legW * .34)}" fill="${C.shoe}" stroke="${P.sage}" stroke-opacity=".6" stroke-width="3"/>`;
+      }
     }
   } else {
     for (const k of [-1, 1]) {
