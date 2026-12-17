@@ -31,7 +31,7 @@ Wzory: „Gitara w kącie” (4.12, rekord konta: 1396 wyświetleń, 30% przewin
 
 ## Akceptacja i publikacja (zadanie zaplanowane „KTF rolka Instagram”)
 - Rytm publikacji: pon 18:30, śr 19:00, pt 18:00 (Europe/Warsaw). Zadanie startuje nd–pt o 14:43: nd/wt/czw = produkcja rolki na następny dzień, pn/śr/pt = publikacja.
-- **Zatwierdzone przez Dawida: 0/3 (reset 15.12.2026 po rolce 14.12 – Dawid wybrał akceptację przed publikacją, aż 3 rolki z rzędu będą dobre).**
+- **Zatwierdzone przez Dawida: 1/3 (reset 15.12.2026 po rolce 14.12 – Dawid wybrał akceptację przed publikacją, aż 3 rolki z rzędu będą dobre). Zatwierdzone: Szalik (17.12).**
 - Dopóki licznik < 3/3: produkcja kończy się zadaniem w panelu `tasks/rolka-<data publikacji>` (link do MP4, opis, zdanie „o czym jest rolka”, instrukcja). W history.json wpis ze `status: "czeka"`. Publikacja planuje post tylko po OK Dawida: wiadomość w zakładce DLA CLAUDE (inbox) z „OK” albo odhaczone zadanie rolki. Prośba o poprawki → poprawiasz, wypychasz (nowy plik z sufiksem -v2), aktualizujesz zadanie, nie publikujesz. Brak odpowiedzi → nie publikujesz, zadanie dostaje priorytet „pilne”.
 - Po OK: createScheduledPost, `status: "zaplanowana"` + metricool_id w history.json, licznik +1, zadanie w panelu `done`. Odrzucona rolka zeruje licznik.
 - Od 3/3: produkcja od razu planuje post na następny dzień (bez panelu), publikacja tylko sprawdza, że post jest w Metricool.

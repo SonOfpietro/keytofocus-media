@@ -300,16 +300,18 @@
     "cover": "media/2026-12-16-szalik.jpg",
     "videoCoverMilliseconds": 1000,
     "duration": 16.9,
-    "publication": "2026-12-16T19:00:00+01:00",
-    "approved_by_dawid": false,
+    "publication": "2026-12-17T19:00:00+01:00",
+    "approved_by_dawid": true,
     "auto": true,
-    "status": "czeka",
+    "status": "zaplanowana",
     "caption": "Szalik miał być na zeszłą zimę. W końcu jest – bo kiedy ręka sięgała po telefon, klucz do Instagrama wisiał w przedpokoju, a druty leżały obok kanapy.\n\nKey to Focus blokuje wybrane aplikacje, a dostęp na ustalony czas dostajesz dopiero po użyciu fizycznego klucza: przyłożeniu tagu NFC albo zeskanowaniu kodu kreskowego z dowolnej rzeczy. Klucz zostawiasz daleko, więc żeby poscrollować, trzeba wstać.\n\nKey to Focus już wkrótce w Google Play. Android 8+, z NFC albo bez – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Więcej: link w bio.\n\nCo u Ciebie najdłużej czeka na wolny wieczór?\n\n#KeyToFocus #mniejscrollowania #cyfrowenawyki #skupienie #Android",
     "release_status": "PRZED PUBLIKACJĄ",
     "post_check": {
       "o_czym": "Ona sięga po telefon, klucz wisi w przedpokoju, więc w końcu robi szalik.",
       "plansze_jak_opowiesc": "tak – „Szalik miał być na zeszłą zimę. Klucz do Instagrama wisi w przedpokoju. No to dziergam. Dzień 2 → 5 → 12. Szalik wyszedł trochę za długi.”",
       "telefon_czytelny": "tak – własny ekran w zbliżeniu: duża kłódka, „Zablokowane” 78 px, „Instagram” 48 px"
-    }
+    },
+    "metricool_id": 472353018,
+    "note": "Akceptacja Dawida 17.12 (OK w czacie); środa minęła bez OK, więc publikacja w czwartek 19:00"
   }
 ]
