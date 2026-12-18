@@ -329,13 +329,14 @@
     "publication": "2026-12-18T18:00:00+01:00",
     "approved_by_dawid": false,
     "auto": true,
-    "status": "czeka",
+    "status": "odrzucona",
     "caption": "Mieszkam obok parku, a nigdy w nim nie byłem. Odkąd klucz do Instagrama wisi przy drzwiach, częściej wychodzę na spacer, niż wchodzę na Instagram – a pies sąsiadki już czeka na mnie pod blokiem.\n\nKey to Focus blokuje wybrane aplikacje, a dostęp na ustalony czas dostajesz dopiero po użyciu fizycznego klucza: przyłożeniu tagu NFC albo zeskanowaniu kodu kreskowego z dowolnej rzeczy. Klucz zostawiasz daleko, więc żeby poscrollować, trzeba wstać.\n\nKey to Focus już wkrótce w Google Play. Android 8+, z NFC albo bez – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Więcej: link w bio.\n\nCo masz pod nosem, a wciąż nie masz na to czasu?\n\n#KeyToFocus #mniejscrollowania #cyfrowenawyki #skupienie #Android",
     "release_status": "PRZED PUBLIKACJĄ",
     "post_check": {
       "o_czym": "On sięga po telefon, klucz wisi przy drzwiach, więc wychodzi na spacer.",
       "plansze_jak_opowiesc": "tak – „Mieszkam obok parku. Nigdy tam nie byłem. Klucz do Instagrama wisi przy drzwiach. Skoro już wstałem, wyjdę na chwilę. Dzień 3 → 7 → 14. Pies sąsiadki już na mnie czeka.”",
       "telefon_czytelny": "tak – własny ekran w zbliżeniu: duża kłódka, „Zablokowane” 78 px, „Instagram” 48 px"
-    }
+    },
+    "note": "Dawid 18.12: „dramat” – nijaka historia (spacer z psem sąsiadki nic nie wnosi, brak emocji); do tego kopia schematu „Szalika”. Nie opublikowana."
   }
 ]

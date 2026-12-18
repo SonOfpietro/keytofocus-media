@@ -12,6 +12,7 @@ Repo z silnikiem animacji, muzyką i gotowymi rolkami dla Key to Focus. Zaplanow
 ## Przepis na rolkę (najważniejsza sekcja)
 Wzory: „Gitara w kącie” (4.12, rekord konta: 1396 wyświetleń, 30% przewinięć), „Bez powodu” (9.12, 213 wyświetleń po 1 dniu, 36% przewinięć).
 
+0. **Pomysł musi coś w widzu poruszyć** (lekcja „Obok parku” 18.12 – Dawid: „dramat”, nijaka historia). Zanim napiszesz cokolwiek, nazwij emocję, którą rolka ma wywołać: uśmiech z rozpoznania („to ja”), wzruszenie, ulga, mała duma. Konkretny, osobisty szczegół zamiast ogólnika: dzwonię do mamy „bez powodu”, gitara zakurzona od trzech lat, spalone patelnie. Spacer „bo tak” albo pies, który pojawia się znikąd, to nie emocja.
 1. **Jedna postać, jedna zwykła sytuacja, jeden zysk.** Zanim cokolwiek narysujesz, opisz rolkę jednym krótkim zdaniem (do 15 słów), np. „On sięga po telefon, klucz wisi w przedpokoju, więc w końcu gra na gitarze”. Jeśli potrzebujesz „ale”, „a”, „więc” więcej niż raz – za skomplikowane, zmień pomysł.
 2. **Klatka 0: zwykłe zdanie z życia**, widoczne od pierwszej klatki. Ma brzmieć jak coś, co widz mógłby powiedzieć znajomemu: „Gitara czekała trzy lata. Telefon – ani sekundy.”, „Zadzwoniłam do mamy. Bez powodu.” Kontrast albo ciekawość, nie slogan.
 3. **Przebieg w 3–4 krokach:**
@@ -19,6 +20,7 @@ Wzory: „Gitara w kącie” (4.12, rekord konta: 1396 wyświetleń, 30% przewin
    - telefon jest zablokowany, a klucz leży daleko – w przedpokoju, w szufladzie, na półce. **Jeden prosty moment, ok. 2 s.** Na telefonie duża kłódka i duże słowo „Zablokowane”, czytelne z odległości kciuka. Jeśli używasz prawdziwego ekranu z `engine/screens/pl/`, pokaż go tak duży albo przybliżony, żeby napisy dało się przeczytać – maleńki zrzut to tylko szum;
    - robi to, co odkładał (pasja, rozmowa, sen, spacer, gotowanie) – najlepiej z upływem czasu: „dzień 2 → dzień 5 → dzień 12”;
    - mała, ciepła puenta, która wynika z sytuacji (kartka od sąsiada, mama w szoku). Bez morału.
+   - **To jest kształt, nie szablon.** Dwie kolejne rolki nie mogą mieć tej samej konstrukcji („Szalik” i „Obok parku” różniły się tylko rekwizytem). Zmieniaj: gdzie jest klucz i czemu (w kuchni, w szufladzie w przedpokoju, został w domu, harmonogram nocny), czy jest upływ czasu („dzień 2 → 5 → 12” najwyżej co drugą rolkę), miejsce, porę dnia, rodzaj puenty. Zdanie „Klucz do Instagrama wisi w przedpokoju/przy drzwiach” nie może pojawić się w dwóch kolejnych rolkach.
 4. **Teksty na ekranie: najwyżej 5 plansz, każda to pełne, naturalne zdanie** (do ~6 słów), min. 1,5 s na przeczytanie.
    - **Test głośnego czytania (obowiązkowy):** przeczytaj wszystkie plansze po kolei, jakbyś opowiadał znajomemu. Jeśli brzmi jak zagadka, szyfr, nagłówek albo wymaga domyślania się – przepisz.
    - Zakazane konstrukcje: „X? Y. Y? Z.” („Przepis? W rolce. Rolka? Na klucz.”), skróty myślowe, gra słów, której trzeba się domyślać, wyliczanki funkcji.
@@ -31,7 +33,9 @@ Wzory: „Gitara w kącie” (4.12, rekord konta: 1396 wyświetleń, 30% przewin
 
 ## Akceptacja i publikacja (zadanie zaplanowane „KTF rolka Instagram”)
 - Rytm publikacji: pon 18:30, śr 19:00, pt 18:00 (Europe/Warsaw). Zadanie startuje nd–pt o 14:43: nd/wt/czw = produkcja rolki na następny dzień, pn/śr/pt = publikacja.
-- **Zatwierdzone przez Dawida: 1/3 (reset 15.12.2026 po rolce 14.12 – Dawid wybrał akceptację przed publikacją, aż 3 rolki z rzędu będą dobre). Zatwierdzone: Szalik (17.12).**
+- **Najpierw pomysły (decyzja Dawida 18.12):** każda rolka zaczyna się od zadania w panelu `tasks/pomysly-<RRRR-MM-DD najbliższego wolnego terminu>` z **3 pomysłami** (różne postacie albo różne konstrukcje). Każdy pomysł: postać, hasło na klatkę 0, 2 zdania przebiegu, emocja i puenta. Dawid wybiera numer w zakładce DLA CLAUDE (albo odhacza zadanie i pisze numer). Dopiero wybrany pomysł idzie do produkcji. „Żaden” albo uwagi → nowe 3 pomysły z uwzględnieniem uwag.
+- **Zatwierdzone przez Dawida: 0/3 (reset 18.12.2026 – odrzucona „Obok parku”; wcześniej zatwierdzony „Szalik”).** Dopóki licznik < 3/3, gotowa rolka z wybranego pomysłu też czeka na OK. Od 3/3 wystarcza wybór pomysłu – gotowa rolka idzie do publikacji bez drugiej akceptacji.
+- Terminy publikacji to sloty, nie obowiązek: jeśli pomysł albo rolka nie jest zatwierdzona na czas, slot przepada i rolka idzie na najbliższy wolny. Lepiej opuścić slot niż wypuścić słabą rolkę.
 - Dopóki licznik < 3/3: produkcja kończy się zadaniem w panelu `tasks/rolka-<data publikacji>` (link do MP4, opis, zdanie „o czym jest rolka”, instrukcja). W history.json wpis ze `status: "czeka"`. Publikacja planuje post tylko po OK Dawida: wiadomość w zakładce DLA CLAUDE (inbox) z „OK” albo odhaczone zadanie rolki. Prośba o poprawki → poprawiasz, wypychasz (nowy plik z sufiksem -v2), aktualizujesz zadanie, nie publikujesz. Brak odpowiedzi → nie publikujesz, zadanie dostaje priorytet „pilne”.
 - Po OK: createScheduledPost, `status: "zaplanowana"` + metricool_id w history.json, licznik +1, zadanie w panelu `done`. Odrzucona rolka zeruje licznik.
 - Od 3/3: produkcja od razu planuje post na następny dzień (bez panelu), publikacja tylko sprawdza, że post jest w Metricool.
@@ -128,4 +132,5 @@ Trzy osobne postacie, niepowiązane ze sobą (nigdy razem, nie są rodziną ani 
 | 09.12 | Bez powodu (B, ONA) | 320 (6 dni) | 35% | ciepłe zdanie z życia |
 | 11.12 | To się ponudź (C, DZIECKO) | 143 (4 dni) | 36% | widzowie zostają (śr. 10,2 s), ale bez aplikacji w historii nie sprzedaje – Dawid: „dramat” |
 | 14.12 | Miałem ją tylko zeskanować (B, ON) | – | – | Dawid: „bełkot”, za skomplikowana |
-| 16.12 | Szalik (C, ONA) | – | – | zatwierdzona przez Dawida, wychodzi 17.12 19:00; 17.12 Metricool bez zmian dla 4–11.12, 14.12 brak w statystykach |
+| 16.12 | Szalik (C, ONA) | – | – | zatwierdzona przez Dawida, opublikowana 17.12 19:00 |
+| 18.12 | Obok parku (C, ON) | – | – | odrzucona – Dawid: „dramat”, nijaka historia bez emocji; ta sama konstrukcja co Szalik |
