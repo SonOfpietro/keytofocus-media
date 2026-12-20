@@ -34,7 +34,7 @@ Wzory: „Gitara w kącie” (4.12, rekord konta: 1396 wyświetleń, 30% przewin
 ## Akceptacja i publikacja (zadanie zaplanowane „KTF rolka Instagram”)
 - Rytm publikacji: pon 18:30, śr 19:00, pt 18:00 (Europe/Warsaw). Zadanie startuje nd–pt o 14:43: nd/wt/czw = produkcja rolki na następny dzień, pn/śr/pt = publikacja.
 - **Najpierw pomysły (decyzja Dawida 18.12):** każda rolka zaczyna się od zadania w panelu `tasks/pomysly-<RRRR-MM-DD najbliższego wolnego terminu>` z **3 pomysłami** (różne postacie albo różne konstrukcje). Każdy pomysł: postać, hasło na klatkę 0, 2 zdania przebiegu, emocja i puenta. Dawid wybiera numer w zakładce DLA CLAUDE (albo odhacza zadanie i pisze numer). Dopiero wybrany pomysł idzie do produkcji. „Żaden” albo uwagi → nowe 3 pomysły z uwzględnieniem uwag.
-- **Zatwierdzone przez Dawida: 0/3 (reset 18.12.2026 – odrzucona „Obok parku”; wcześniej zatwierdzony „Szalik”).** Dopóki licznik < 3/3, gotowa rolka z wybranego pomysłu też czeka na OK. Od 3/3 wystarcza wybór pomysłu – gotowa rolka idzie do publikacji bez drugiej akceptacji.
+- **Zatwierdzone przez Dawida: 1/3 („Książka” 20.12; reset 18.12.2026 – odrzucona „Obok parku”; wcześniej zatwierdzony „Szalik”).** Dopóki licznik < 3/3, gotowa rolka z wybranego pomysłu też czeka na OK. Od 3/3 wystarcza wybór pomysłu – gotowa rolka idzie do publikacji bez drugiej akceptacji.
 - Terminy publikacji to sloty, nie obowiązek: jeśli pomysł albo rolka nie jest zatwierdzona na czas, slot przepada i rolka idzie na najbliższy wolny. Lepiej opuścić slot niż wypuścić słabą rolkę.
 - Dopóki licznik < 3/3: produkcja kończy się zadaniem w panelu `tasks/rolka-<data publikacji>` (link do MP4, opis, zdanie „o czym jest rolka”, instrukcja). W history.json wpis ze `status: "czeka"`. Publikacja planuje post tylko po OK Dawida: wiadomość w zakładce DLA CLAUDE (inbox) z „OK” albo odhaczone zadanie rolki. Prośba o poprawki → poprawiasz, wypychasz (nowy plik z sufiksem -v2), aktualizujesz zadanie, nie publikujesz. Brak odpowiedzi → nie publikujesz, zadanie dostaje priorytet „pilne”.
 - Po OK: createScheduledPost, `status: "zaplanowana"` + metricool_id w history.json, licznik +1, zadanie w panelu `done`. Odrzucona rolka zeruje licznik.
@@ -134,3 +134,4 @@ Trzy osobne postacie, niepowiązane ze sobą (nigdy razem, nie są rodziną ani 
 | 14.12 | Miałem ją tylko zeskanować (B, ON) | – | – | Dawid: „bełkot”, za skomplikowana |
 | 16.12 | Szalik (C, ONA) | – | – | zatwierdzona przez Dawida, opublikowana 17.12 19:00 |
 | 18.12 | Obok parku (C, ON) | – | – | odrzucona – Dawid: „dramat”, nijaka historia bez emocji; ta sama konstrukcja co Szalik |
+| 21.12 | Książka (C, ON) | – | – | pierwsza z „najpierw pomysły”; zatwierdzona 20.12, zaplanowana pon 21.12 18:30 |

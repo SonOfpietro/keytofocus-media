@@ -354,9 +354,12 @@
   "videoCoverMilliseconds": 500,
   "duration": 15.9,
   "publication": "2026-12-21T18:30:00+01:00",
-  "approved_by_dawid": false,
+  "approved_by_dawid": true,
   "auto": false,
-  "status": "czeka",
-  "caption": "Przez miesiące zasypiałem z telefonem w ręku. Wczoraj klucz został w kuchni, nie chciało mi się po niego wstawać – i zasnąłem nad książką.\n\nKey to Focus blokuje wybrane aplikacje, np. na noc według harmonogramu, i odblokowuje je dopiero po przyłożeniu fizycznego klucza. Wystarczy zostawić klucz w innym pokoju.\n\nKey to Focus już wkrótce w Google Play. Android 8+, z NFC albo bez – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Więcej: link w bio.\n\nZ czym Ty zasypiasz – z telefonem czy z książką?\n\n#KeyToFocus #mniejscrollowania #cyfrowenawyki #skupienie #Android"
+  "status": "zaplanowana",
+  "caption": "Przez miesiące zasypiałem z telefonem w ręku. Wczoraj klucz został w kuchni, nie chciało mi się po niego wstawać – i zasnąłem nad książką.\n\nKey to Focus blokuje wybrane aplikacje, np. na noc według harmonogramu, i odblokowuje je dopiero po przyłożeniu fizycznego klucza. Wystarczy zostawić klucz w innym pokoju.\n\nKey to Focus już wkrótce w Google Play. Android 8+, z NFC albo bez – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Więcej: link w bio.\n\nZ czym Ty zasypiasz – z telefonem czy z książką?\n\n#KeyToFocus #mniejscrollowania #cyfrowenawyki #skupienie #Android",
+  "metricool_id": 477321974,
+  "metricoolUuid": "-2565951086249555450",
+  "note": "Akceptacja Dawida 20.12 (OK w czacie sesji zadania), zaplanowana na pon 21.12 18:30"
  }
 ]
