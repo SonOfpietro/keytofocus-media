@@ -49,6 +49,11 @@ const POSES = {
   // chód: dwie fazy kroku do przełączania co ~0,3 s (prawa / lewa noga uniesiona, ręce w przeciwfazie) + przesuwanie postaci w rolce
   walk1:  { l: [-0.58, -0.05], r: [0.66, 0.05], tilt: 0.02, stride: 1 },
   walk2:  { l: [-0.66, 0.05], r: [0.58, -0.05], tilt: -0.02, stride: -1 },
+  // siad po turecku na podłodze (stopy/podłoga w y = 0)
+  floor:      { l: [-0.72, -0.12], r: [0.72, -0.12], tilt: 0, floor: true },                       // dłonie na kolanach
+  floorphone: { l: [-0.14, -0.6], r: [0.10, -0.64], tilt: 0.1, floor: true, phone: true, look: 'down' },
+  floorhold:  { l: [-0.34, -0.3], r: [0.34, -0.3], tilt: 0.05, floor: true },                      // obie dłonie przed sobą (paczka, kubek)
+  floorshrug: { l: [-1.0, -0.86], r: [1.0, -0.86], tilt: 0.05, floor: true, elbow: 'down' },
 };
 
 const EXPR = {
@@ -64,8 +69,11 @@ const EXPR = {
 
 const f = (n) => Math.round(n * 10) / 10;
 let UID = 0;
+// Nadpisanie pozy klatka po klatce (płynny ruch rąk): opts.hands = { l: [x, y], r: [x, y] } w jednostkach z POSES, opts.tilt w radianach, opts.elbow = 'down' | 'out'.
+const withHands = (pose, o = {}) => ({ ...pose, ...(o.hands?.l && { l: o.hands.l }), ...(o.hands?.r && { r: o.hands.r }), ...(o.tilt !== undefined && { tilt: o.tilt }), ...(o.elbow && { elbow: o.elbow }) });
+const dropOf = (C, pose) => (pose.floor ? -C.hipY - 62 : pose.sit ? C.hipY * -0.36 : 0);   // o ile niżej jest tułów przy siadzie
 
-function ik(S, T, a, b, outward) {
+function ik(S, T, a, b, outward, elbow) {
   let dx = T[0] - S[0], dy = T[1] - S[1];
   let d = Math.hypot(dx, dy);
   const dmax = a + b - 2, dmin = Math.abs(a - b) + 2;
@@ -76,7 +84,8 @@ function ik(S, T, a, b, outward) {
   const al = Math.acos(Math.min(1, Math.max(-1, (a * a + d * d - b * b) / (2 * a * d))));
   const cands = [base + al, base - al].map((ang) => [S[0] + Math.cos(ang) * a, S[1] + Math.sin(ang) * a]);
   // łokieć na zewnątrz i raczej w dół
-  cands.sort((p, q) => (q[0] * outward + q[1] * 0.35) - (p[0] * outward + p[1] * 0.35));
+  if (elbow === 'down') cands.sort((p, q) => q[1] - p[1]);        // łokieć przy ciele, dłoń w górze (wzruszenie ramion, trzymanie czegoś przy uchu)
+  else cands.sort((p, q) => (q[0] * outward + q[1] * 0.35) - (p[0] * outward + p[1] * 0.35));
   return [cands[0], T];
 }
 
@@ -163,28 +172,28 @@ function seatSVG(kind, C) {
 
 // Łańcuch ramienia (bark → łokieć → dłoń) wg celu pozy; wspólne dla rysowania i castHands.
 function armChain(C, pose) {
-  const sitDrop = pose.sit ? (C.hipY * -0.36) : 0, shY = C.shY + sitDrop, sw = C.shW / 2, scale = C.upper + C.fore;
+  const sitDrop = dropOf(C, pose), shY = C.shY + sitDrop, sw = C.shW / 2, scale = C.upper + C.fore;
   return [[-1, 'l'], [1, 'r']].map(([side, key]) => {
     const S = [side * (sw - 14), shY + 22], t = pose[key];
     // t[1]: 0 = ręka wzdłuż ciała (dłoń na wysokości bioder), ujemne = w górę
     const T = [t[0] * scale, shY + 22 + scale * 0.92 + t[1] * scale];
-    const [El, H] = ik(S, T, C.upper, C.fore, side);
+    const [El, H] = ik(S, T, C.upper, C.fore, side, pose.elbow);
     return { S, El, H };
   });
 }
 
 // Pozycje dłoni w układzie postaci (stopy w 0,0) – do przyczepiania rekwizytów w rolce.
-export function castHands(who, pose = 'stand') {
-  const [l, r] = armChain(CAST[who], POSES[pose]);
+export function castHands(who, pose = 'stand', over = {}) {
+  const [l, r] = armChain(CAST[who], withHands(POSES[pose], over));
   return { l: l.H, r: r.H };
 }
 
 export function castSVG(who, opts = {}) {
   const C = CAST[who];
   if (!C) throw new Error(`Nieznana postać: ${who}`);
-  const pose = POSES[opts.pose || 'stand'];
+  const pose = withHands(POSES[opts.pose || 'stand'], opts);
   const E = EXPR[opts.expr || 'neutral'];
-  const sitDrop = pose.sit ? (C.hipY * -0.36) : 0;           // tułów niżej przy siadzie
+  const sitDrop = dropOf(C, pose);                           // tułów niżej przy siadzie
   const hipY = C.hipY + sitDrop, shY = C.shY + sitDrop, headY = C.headY + sitDrop;
   const r = C.headR, sw = C.shW / 2, hw = C.hipW / 2;
   const glow = !!pose.phone;
@@ -194,7 +203,15 @@ export function castSVG(who, opts = {}) {
   s += seatSVG(opts.seat, { hipY });
 
   // nogi
-  if (pose.sit) {
+  if (pose.floor) {
+    // po turecku: uda na boki do kolan, podudzia skrzyżowane przed sobą
+    const kneeX = hw * 1.72, kneeY = -44;
+    for (const k of [1, -1]) s += limb([[k * hw * .5, hipY + 4], [k * kneeX, kneeY]], C.legW * 1.12, C.pants);
+    for (const k of [1, -1]) {
+      s += limb([[k * kneeX, kneeY], [-k * hw * .5, -22]], C.legW * .92, C.pants);
+      s += `<ellipse cx="${f(-k * hw * .78)}" cy="-18" rx="${f(C.legW * .7)}" ry="${f(C.legW * .36)}" fill="${C.shoe}" stroke="${P.sage}" stroke-opacity=".6" stroke-width="3"/>`;
+    }
+  } else if (pose.sit) {
     for (const k of [-1, 1]) {
       const kx = k * (hw * .52);
       s += limb([[kx * .9, hipY + 10], [kx * 1.08, hipY + 46]], C.legW * 1.3, C.pants); s += limb([[kx * 1.08, hipY + 46], [kx * 1.1, -26]], C.legW, C.pants);
@@ -273,10 +290,12 @@ export function castSVG(who, opts = {}) {
     hairFront(C) +
     `</g>`;
 
-  s += head + arms + phone;
+  // opts.part: 'body' = wszystko bez rąk, 'arms' = same ręce z telefonem – żeby rekwizyt narysować między nimi
+  let front = arms + phone;
   for (const H of hands) {
-    s += `<circle cx="${f(H[0])}" cy="${f(H[1])}" r="${C.kid ? 14 : 17}" fill="${C.skin}" stroke="${P.sage}" stroke-width="2.5"/>`;
+    front += `<circle cx="${f(H[0])}" cy="${f(H[1])}" r="${C.kid ? 14 : 17}" fill="${C.skin}" stroke="${P.sage}" stroke-width="2.5"/>`;
   }
+  s = opts.part === 'body' ? s + head : opts.part === 'arms' ? front : s + head + front;
   const vb = opts.viewBox || '-230 -800 460 820';
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}" width="${opts.width || 460}" height="${opts.height || 820}">${s}</svg>`;
 }

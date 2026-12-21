@@ -59,7 +59,7 @@ Trzy osobne postacie, niepowiązane ze sobą (nigdy razem, nie są rodziną ani 
 - **ONA** (ok. 25 lat): jaśniejsze włosy w koku, golf, kolczyki-kółka. Pokój we wspólnym mieszkaniu: nauka, plany, tramwaj, siłownia.
 - **DZIECKO** (ok. 7 lat): duża głowa, dwa kosmyki, koszulka w paski. **Bez telefonu.** Gra tylko wtedy, gdy aplikacja jest w historii przez telefon dorosłego poza kadrem (głos, ręce): dorosły blokuje **swój** telefon i nagle ma czas dla dziecka. Nigdy nie sugeruj aplikacji dla dzieci ani kontroli rodzicielskiej. Bez takiego prostego pomysłu – nie używaj dziecka.
 - Rotacja: nie ta sama postać dwa razy z rzędu.
-- Wygląd tylko z `engine/cast/cast.mjs` (wzór: `engine/cast/obsada.png`): `castSVG(kto, {pose, expr, seat})`; pozy: stand, phone, reach, shrug, point, sit, sitphone, hold, call, sitcall, sitreach, draw; `castHands(kto, pose)` – pozycje dłoni do rekwizytów; miny: neutral, happy, surprised, tired, focused, sheepish, down, thinking; seat: couch | chair. Nie przerysowuj postaci. Brakującą pozę dodaj do `POSES` (ten sam szkielet) i zacommituj.
+- Wygląd tylko z `engine/cast/cast.mjs` (wzór: `engine/cast/obsada.png`): `castSVG(kto, {pose, expr, seat})`; pozy: stand, phone, reach, shrug, point, sit, sitphone, hold, call, sitcall, sitreach, draw, floor, floorphone, floorhold, floorshrug (po turecku na podłodze); `castHands(kto, pose)` – pozycje dłoni do rekwizytów; płynny ruch rąk klatka po klatce: `hands: {l, r}`, `tilt`, `elbow`, a rekwizyt między tułowiem a rękami: `part: 'body' | 'arms'` (wzór: `reels/2026-12-23-prezenty/`, funkcja `actor`); miny: neutral, happy, surprised, tired, focused, sheepish, down, thinking; seat: couch | chair. Nie przerysowuj postaci. Brakującą pozę dodaj do `POSES` (ten sam szkielet) i zacommituj.
   - canvas: `loadImage(Buffer.from(castSVG(...)))` → `drawImage`. HyperFrames: SVG w HTML, przełączanie póz przez opacity.
   - Ruch: oddech (skala Y 1,00–1,01), mrugnięcie, przenikanie póz, przesuwanie postaci. Postać duża, z przodu, ok. 40–55% wysokości kadru.
 
@@ -135,3 +135,4 @@ Trzy osobne postacie, niepowiązane ze sobą (nigdy razem, nie są rodziną ani 
 | 17.12 | Szalik (C, ONA) | 157 (4 dni) | 42% | zatwierdzona przez Dawida; śr. oglądanie 6,6 s z 16,9 s, więcej przewinięć na starcie niż „Bez powodu” |
 | 18.12 | Obok parku (C, ON) | – | – | odrzucona – Dawid: „dramat”, nijaka historia bez emocji; ta sama konstrukcja co Szalik |
 | 21.12 | Książka (C, ON) | – | – | pierwsza z „najpierw pomysły”; zatwierdzona 20.12, zaplanowana pon 21.12 18:30 |
+| 23.12 | Prezenty (C, ONA) | – | – | pomysł 1 wybrany przez Dawida 21.12; czeka na OK, slot śr 23.12 19:00 |

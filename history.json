@@ -362,5 +362,31 @@
   "metricool_id": 477321974,
   "metricoolUuid": "-2565951086249555450",
   "note": "Akceptacja Dawida 20.12 (OK w czacie sesji zadania), zaplanowana na pon 21.12 18:30"
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "prezenty",
+  "hook": "Prezenty zawsze pakuję w Wigilię. O 17:00.",
+  "summary": "Ona zapakowała klucz do prezentu i nie może scrollować, dopóki tata go nie rozpakuje.",
+  "theme": "23 grudnia, ONA po turecku na dywanie przy choince; na pudełku leży klucz (tag NFC), a ona zawija je w papier razem z nim → sięga po telefon → duża kłódka „Zablokowane” → stos jednakowych prezentów, w jednym prześwieca klucz → potrząsa niewłaściwą paczką przy uchu → wzrusza ramionami: „Przecież nie będę ich rozpakowywać.” → pakuje resztę w przyspieszeniu → stoi przy choince, „W tym roku skończyłam dzień wcześniej.”, kartka z kalendarza 23 → 24 → Wigilia oczami taty: wyjmuje skarpety, a potem klucz, ona zdziwiona i śmiech; dźwięk: rytm z pakowania (papier, taśma, nożyczki), pizzicato i mały klarnet w G-dur, własny motyw bez cytatów z kolęd",
+  "emotion": "śmiech z rozpoznania („to ja co roku”) i ciepło świąt",
+  "idea_pick": "pomysł 1 z tasks/pomysly-2026-12-23 (wybór Dawida 21.12 w czacie sesji zadania)",
+  "format": "C (ilustrowana mini-scenka, styl v2, canvas)",
+  "cast": "ONA",
+  "file": "media/2026-12-23-prezenty.mp4",
+  "cover": "media/2026-12-23-prezenty.jpg",
+  "videoCoverMilliseconds": 1500,
+  "duration": 17.5,
+  "publication": "2026-12-23T19:00:00+01:00",
+  "approved_by_dawid": false,
+  "auto": false,
+  "status": "czeka",
+  "caption": "Prezenty zawsze pakuję w Wigilię o 17:00. W tym roku skończyłam dzień wcześniej, bo klucz do Instagrama niechcący zapakowałam do jednego z nich. Tata dostał skarpety i niespodziankę.\n\nKey to Focus blokuje wybrane aplikacje, a dostęp na ustalony czas daje dopiero fizyczny klucz, na przykład tag NFC. Nie musi leżeć w prezencie – wystarczy, że trzeba po niego wstać.\n\nKey to Focus już wkrótce w Google Play. Android 8+, z NFC albo bez – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Więcej: link w bio.\n\nA Ty masz już zapakowane prezenty?\n\n#KeyToFocus #mniejscrollowania #cyfrowenawyki #skupienie #Android",
+  "release_status": "PRZED PUBLIKACJĄ",
+  "post_check": {
+   "o_czym": "Ona zapakowała klucz do prezentu i nie może scrollować, dopóki tata go nie rozpakuje.",
+   "plansze_jak_opowiesc": "tak – „Prezenty zawsze pakuję w Wigilię. O 17:00. Klucz zapakowałam do któregoś prezentu. Przecież nie będę ich rozpakowywać. W tym roku skończyłam dzień wcześniej. Tata dostał skarpety i klucz do Instagrama.”",
+   "telefon_czytelny": "tak – własny ekran na prawie całą wysokość kadru: duża kłódka, „Zablokowane” 84 px, „Instagram” 52 px, „Odblokujesz tylko kluczem” 38 px"
+  }
  }
 ]
