@@ -392,7 +392,7 @@
   "cover": "media/2026-12-23-prezenty.jpg",
   "videoCoverMilliseconds": 1500,
   "duration": 17.5,
-  "publication": "2026-12-22T19:00:00+01:00",
+  "publication": "2026-12-23T19:00:00+01:00",
   "approved_by_dawid": true,
   "auto": false,
   "status": "zaplanowana",
@@ -403,9 +403,9 @@
    "plansze_jak_opowiesc": "tak – „Prezenty zawsze pakuję w Wigilię. O 17:00. Klucz zapakowałam do któregoś prezentu. Przecież nie będę ich rozpakowywać. W tym roku skończyłam dzień wcześniej. Tata dostał skarpety i klucz do Instagrama.”",
    "telefon_czytelny": "tak – własny ekran na prawie całą wysokość kadru: duża kłódka, „Zablokowane” 84 px, „Instagram” 52 px, „Odblokujesz tylko kluczem” 38 px"
   },
-  "metricool_id": 480506267,
+  "metricool_id": 480507371,
   "metricoolUuid": "3742964138521936937",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7991235&openWithPostUuid=3742964138521936937",
-  "note": "Akceptacja Dawida 22.12 ok. 14:55 („Ok na wszystko, dziś ma wyjść rolka” w czacie sesji zadania); na jego prośbę zaplanowana na wt 22.12 19:00 zamiast śr 23.12"
+  "note": "Akceptacja Dawida 22.12 ok. 14:55 w czacie sesji zadania („Ok na wszystko”); najpierw na jego prośbę zaplanowana na wt 22.12 19:00, chwilę później przeniesiona na jego prośbę („Jednak nie dziś, jutro”) na śr 23.12 19:00"
  }
 ]
