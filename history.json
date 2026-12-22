@@ -392,16 +392,20 @@
   "cover": "media/2026-12-23-prezenty.jpg",
   "videoCoverMilliseconds": 1500,
   "duration": 17.5,
-  "publication": "2026-12-23T19:00:00+01:00",
-  "approved_by_dawid": false,
+  "publication": "2026-12-22T19:00:00+01:00",
+  "approved_by_dawid": true,
   "auto": false,
-  "status": "czeka",
+  "status": "zaplanowana",
   "caption": "Prezenty zawsze pakuję w Wigilię o 17:00. W tym roku skończyłam dzień wcześniej, bo klucz do Instagrama niechcący zapakowałam do jednego z nich. Tata dostał skarpety i niespodziankę.\n\nKey to Focus blokuje wybrane aplikacje, a dostęp na ustalony czas daje dopiero fizyczny klucz, na przykład tag NFC. Nie musi leżeć w prezencie – wystarczy, że trzeba po niego wstać.\n\nKey to Focus już wkrótce w Google Play. Android 8+, z NFC albo bez – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Więcej: link w bio.\n\nA Ty masz już zapakowane prezenty?\n\n#KeyToFocus #mniejscrollowania #cyfrowenawyki #skupienie #Android",
   "release_status": "PRZED PUBLIKACJĄ",
   "post_check": {
    "o_czym": "Ona zapakowała klucz do prezentu i nie może scrollować, dopóki tata go nie rozpakuje.",
    "plansze_jak_opowiesc": "tak – „Prezenty zawsze pakuję w Wigilię. O 17:00. Klucz zapakowałam do któregoś prezentu. Przecież nie będę ich rozpakowywać. W tym roku skończyłam dzień wcześniej. Tata dostał skarpety i klucz do Instagrama.”",
    "telefon_czytelny": "tak – własny ekran na prawie całą wysokość kadru: duża kłódka, „Zablokowane” 84 px, „Instagram” 52 px, „Odblokujesz tylko kluczem” 38 px"
-  }
+  },
+  "metricool_id": 480506267,
+  "metricoolUuid": "3742964138521936937",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7991235&openWithPostUuid=3742964138521936937",
+  "note": "Akceptacja Dawida 22.12 ok. 14:55 („Ok na wszystko, dziś ma wyjść rolka” w czacie sesji zadania); na jego prośbę zaplanowana na wt 22.12 19:00 zamiast śr 23.12"
  }
 ]
