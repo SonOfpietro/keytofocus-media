@@ -134,5 +134,6 @@ Trzy osobne postacie, niepowiązane ze sobą (nigdy razem, nie są rodziną ani 
 | 14.12 | Miałem ją tylko zeskanować (B, ON) | – | – | Dawid: „bełkot”, za skomplikowana |
 | 17.12 | Szalik (C, ONA) | 160 (6 dni) | 42% | zatwierdzona przez Dawida; śr. oglądanie 6,6 s z 16,9 s, więcej przewinięć na starcie niż „Bez powodu” |
 | 18.12 | Obok parku (C, ON) | – | – | odrzucona – Dawid: „dramat”, nijaka historia bez emocji; ta sama konstrukcja co Szalik |
-| 21.12 | Książka (C, ON) | 143 (1 dzień) | 43% | najlepsze utrzymanie: śr. oglądanie 12,7 s z 15,9 s (Szalik 6,6 s) – noc w łóżku, rozpoznanie „to ja”, bez upływu dni; start nadal traci ok. 43% |
+| 21.12 | Książka (C, ON) | 143 (2 dni) | 43% | najlepsze utrzymanie: śr. oglądanie 12,7 s z 15,9 s (Szalik 6,6 s) – noc w łóżku, rozpoznanie „to ja”, bez upływu dni; start nadal traci ok. 43% |
 | 23.12 | Prezenty (C, ONA) | – | – | pomysł 1 wybrany przez Dawida 21.12; zatwierdzona 22.12, zaplanowana śr 23.12 19:00 |
+| 25.12 | Buty do biegania (C, ON) | – | – | pomysł 3 wybrany przez Dawida 23.12; Książka po 2 dniach nadal 143 – zasięg staje po 1. dniu; czeka na OK |

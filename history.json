@@ -407,5 +407,31 @@
   "metricoolUuid": "3742964138521936937",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7991235&openWithPostUuid=3742964138521936937",
   "note": "Akceptacja Dawida 22.12 ok. 14:55 w czacie sesji zadania („Ok na wszystko”); najpierw na jego prośbę zaplanowana na wt 22.12 19:00, chwilę później przeniesiona na jego prośbę („Jednak nie dziś, jutro”) na śr 23.12 19:00"
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "buty-do-biegania",
+  "hook": "Buty do biegania kupiłem w styczniu. Zeszłym.",
+  "summary": "Rano Instagram jest zablokowany do ósmej, więc on w końcu biega.",
+  "theme": "7:00, ON siedzi na brzegu łóżka w kawalerce, budzik z dzwonkami, przy łóżku nowe buty do biegania z metką → przeciąga się, klepie budzik, bierze telefon → duża kłódka „Zablokowane”, „Instagram”, „do 8:00” (harmonogram), „Wcześniej tylko kluczem” → zerka na klucz (tag NFC) na półce po drugiej stronie pokoju, potem na buty, uśmiech, zrywa metkę: „No to biegam.” → Dzień 2: biegnie na wprost w ciemnym parku, zmęczony, para z ust; kamera przy ziemi: pani z kijkami (widać tylko płaszcz od kolan, buty z futerkiem i kijki) wyprzedza jego człapiące buty → Dzień 5: równy bieg → Dzień 12: kamera przy ziemi, on mija panią z kijkami → wschód słońca, staje z rękami na biodrach, uśmiech: „Pani z kijkami już mnie nie wyprzedza.”; dźwięk: gitara Karplusa–Stronga w A-dur (nowy instrument), budzik, tykanie do ósmej, zerwana metka i akord A, kroki – chrzęst śniegu i miękki bęben – przyspieszają (0,4 → 0,31 → 0,25 s), stukające kijki jadą z lewej na prawo, świst, wróble, kadencja D → E → A i wydech",
+  "emotion": "śmiech z rozpoznania („to ja z postanowieniem z zeszłego stycznia”) i mała duma",
+  "idea_pick": "pomysł 3 z tasks/pomysly-2026-12-25 (wybór Dawida 23.12 w czacie sesji zadania)",
+  "format": "C (ilustrowana mini-scenka, styl v2, canvas)",
+  "cast": "ON",
+  "file": "media/2026-12-25-buty-do-biegania.mp4",
+  "cover": "media/2026-12-25-buty-do-biegania.jpg",
+  "videoCoverMilliseconds": 1000,
+  "duration": 16.4,
+  "publication": "2026-12-25T18:00:00+01:00",
+  "approved_by_dawid": false,
+  "auto": false,
+  "status": "czeka",
+  "caption": "Buty do biegania kupiłem w styczniu. Zeszłym. Rano zamiast biegać przewijałem Instagrama w łóżku.\n\nKey to Focus blokuje wybrane aplikacje także według harmonogramu – u mnie Instagram jest zablokowany do ósmej rano. Wcześniej dostęp na ustalony czas daje dopiero fizyczny klucz, a ten leży po drugiej stronie pokoju.\n\nKey to Focus już wkrótce w Google Play. Android 8+, z NFC albo bez – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Więcej: link w bio.\n\nA co u Ciebie czeka od zeszłego stycznia?\n\n#KeyToFocus #mniejscrollowania #cyfrowenawyki #skupienie #Android",
+  "release_status": "PRZED PUBLIKACJĄ",
+  "post_check": {
+   "o_czym": "Rano Instagram jest zablokowany do ósmej, więc on w końcu biega.",
+   "plansze_jak_opowiesc": "tak – „Buty do biegania kupiłem w styczniu. Zeszłym. Rano Instagram mam zablokowany do ósmej. No to biegam. Dzień 2 → 5 → 12. Pani z kijkami już mnie nie wyprzedza.”",
+   "telefon_czytelny": "tak – własny ekran 560×1000 px: duża kłódka, „Zablokowane” 80 px, „Instagram” 50 px, „do 8:00” 42 px, „Wcześniej tylko kluczem” 36 px"
+  }
  }
 ]
