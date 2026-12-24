@@ -319,6 +319,11 @@
     "views": 160,
     "avg_watch_s": 6.5,
     "skip_rate_3s": "42%"
+   },
+   "2026-12-24": {
+    "views": 161,
+    "avg_watch_s": 6.5,
+    "skip_rate_3s": "43%"
    }
   }
  },
@@ -375,6 +380,11 @@
     "views": 143,
     "avg_watch_s": 12.7,
     "skip_rate_3s": "43%"
+   },
+   "2026-12-24": {
+    "views": 143,
+    "avg_watch_s": 12.6,
+    "skip_rate_3s": "43%"
    }
   }
  },
@@ -395,7 +405,7 @@
   "publication": "2026-12-23T19:00:00+01:00",
   "approved_by_dawid": true,
   "auto": false,
-  "status": "zaplanowana",
+  "status": "opublikowana",
   "caption": "Prezenty zawsze pakuję w Wigilię o 17:00. W tym roku skończyłam dzień wcześniej, bo klucz do Instagrama niechcący zapakowałam do jednego z nich. Tata dostał skarpety i niespodziankę.\n\nKey to Focus blokuje wybrane aplikacje, a dostęp na ustalony czas daje dopiero fizyczny klucz, na przykład tag NFC. Nie musi leżeć w prezencie – wystarczy, że trzeba po niego wstać.\n\nKey to Focus już wkrótce w Google Play. Android 8+, z NFC albo bez – wtedy kluczem jest kod kreskowy z dowolnej rzeczy. Więcej: link w bio.\n\nA Ty masz już zapakowane prezenty?\n\n#KeyToFocus #mniejscrollowania #cyfrowenawyki #skupienie #Android",
   "release_status": "PRZED PUBLIKACJĄ",
   "post_check": {
@@ -406,7 +416,8 @@
   "metricool_id": 480507371,
   "metricoolUuid": "3742964138521936937",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7991235&openWithPostUuid=3742964138521936937",
-  "note": "Akceptacja Dawida 22.12 ok. 14:55 w czacie sesji zadania („Ok na wszystko”); najpierw na jego prośbę zaplanowana na wt 22.12 19:00, chwilę później przeniesiona na jego prośbę („Jednak nie dziś, jutro”) na śr 23.12 19:00"
+  "note": "Akceptacja Dawida 22.12 ok. 14:55 w czacie sesji zadania („Ok na wszystko”); najpierw na jego prośbę zaplanowana na wt 22.12 19:00, chwilę później przeniesiona na jego prośbę („Jednak nie dziś, jutro”) na śr 23.12 19:00. Opublikowana śr 23.12 19:00 (Metricool: PUBLISHED); 24.12 Metricool nie ma jeszcze statystyk rolki",
+  "url": "https://www.instagram.com/reel/DhTPQ-vQW73/"
  },
  {
   "date": "2026-12-25",
